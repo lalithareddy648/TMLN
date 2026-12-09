@@ -1,5 +1,6 @@
 // const API_BASE = 'https://wallet-auth-70v9.onrender.com/api';
-const API_BASE = 'http://10.95.92.79:2040/api';
+// const API_BASE = 'http://10.95.92.79:2040/api';
+const API_BASE = 'https://tmln1.onrender.com/api';
 
 function getUserId() {
   return localStorage.getItem('userId');
